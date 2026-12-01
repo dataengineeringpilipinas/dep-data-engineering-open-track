@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:10:17Z",
+  "generated_at": "2026-12-01T19:21:04Z",
   "issues": [
     {
       "body": "### Builder Name\n\nFroncoyz Verano\n\n### Cohort\n\n2026-A\n\n### GitHub Repo URL\n\nhttps://github.com/Connette/dep-starter-kit\n\n### Commit Hash\n\n1f5ca9de0899a3f75af3ac02b1ad601832e7b130\n\n### Self-Check\n\n- [x] My repo is public and accessible via the URL above.\n- [x] My README exists and describes the project problem and data source.\n- [x] The commit hash above points to my latest submission snapshot.",
@@ -4914,7 +4914,7 @@
     },
     {
       "body": "### Builder Name\n\nRobert Tulagan\n\n### Cohort\n\n2026-A\n\n### GitHub Repo URL\n\nhttps://github.com/robaaaru/dep-data-engineering-open-track-roberttulagan\n\n### Commit Hash\n\nc34715cf8e1f14d3c50eeb0a9928cd765e803e99\n\n### Live Project URL\n\nhttps://robaaaru.github.io/dep-data-engineering-open-track-roberttulagan/\n\n### Self-Check\n\n- [x] `dashboard/index.html` exists in my repo.\n- [x] The live URL above loads correctly in a browser.\n- [x] `requirements.txt` is complete and up to date.\n- [x] My README includes the live URL and a project summary.\n- [x] I have a short demo script or presentation ready.\n- [x] The commit hash above points to my latest submission snapshot.",
-      "closed_at": null,
+      "closed_at": "2026-12-01T09:49:10Z",
       "created_at": "2026-11-25T10:40:10Z",
       "html_url": "https://github.com/dataengineeringpilipinas/dep-data-engineering-open-track/issues/266",
       "labels": [
@@ -4922,16 +4922,16 @@
           "name": "milestone-submission"
         },
         {
-          "name": "M6"
+          "name": "passed"
         },
         {
-          "name": "ready-for-review"
+          "name": "M6"
         }
       ],
       "number": 266,
       "pull_request": false,
       "title": "[M6] Robert Tulagan  — Rice Price Spikes and Typhoon Warnings: A Province-Level Overlap Analysis",
-      "updated_at": "2026-11-30T14:02:02Z",
+      "updated_at": "2026-12-01T09:49:12Z",
       "user": {
         "login": "robaaaru"
       }

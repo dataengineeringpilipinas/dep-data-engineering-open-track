@@ -1,6 +1,6 @@
 {
   "cohort": "2026-A",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-02",
   "source": "GitHub milestone-submission issues + enrolled-participants.json",
   "builders": [
     {
@@ -354,13 +354,13 @@
     {
       "name": "Tulagan, Robert Angelo H.",
       "github": "https://github.com/robaaaru",
-      "status": "In progress",
+      "status": "Completed",
       "projectTopic": "Rice Price Spikes and Typhoon Warnings: A Province-Level Overlap Analysis",
       "startDate": "2026-06-22",
       "activeWeek": "W24",
       "currentMilestone": 6,
       "milestonesSubmitted": 7,
-      "milestonesPassed": 6,
+      "milestonesPassed": 7,
       "phase": "Packaging & Deployment"
     },
     {
