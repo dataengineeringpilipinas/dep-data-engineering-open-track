@@ -4,11 +4,71 @@ All notable changes to this repository are recorded here.
 
 ---
 
-## [0.12.4] - 2026-11-25 — Issue Intake Templates
+## [0.14.0] - 2026-12-03 — Issue Intake Templates
 
 ### Added
 
 - Bug reports now have their own issue form (labeled `bug`, kept out of the milestone pipeline), and people building along without a slot can file a waitlist application (labeled `waitlist`). Blank issues are disabled, and questions route to Discord and the FAQ through contact links.
+- `VOLUNTEER_GUIDE.md` documents the slot backfill process for moderators, and the FAQ has a waitlist entry.
+
+---
+
+## [0.13.3] - 2026-11-27 — Board Sync Logic Has Regression Tests
+
+### Added
+
+- `.github/scripts/test_board_sync.js` runs the board sync's embedded script against a stubbed GitHub client, and CI now runs it. It covers Status mapping, idempotence, option aliases, event filtering, the `workflow_dispatch` input, and the project/field/option IDs sent to the mutation. The stub omits `id` and `optionId` unless the queries select them, so regressions like the missing project ID fail the suite.
+
+---
+
+## [0.13.2] - 2026-11-27 — Board Sync Selects the Project ID
+
+### Fixed
+
+- The project lookup now selects `id`, so `project.id` is defined when the item query and the update mutation run. Without it the first run failed with `Variable $projectId of type ID! was provided invalid value`.
+
+---
+
+## [0.13.1] - 2026-11-27 — Board Sync Runs Against the Live Project
+
+### Fixed
+
+- `project-board-sync.yml` sent GraphQL documents GitHub rejects: the project lookup selected fields directly on the `ProjectV2FieldConfiguration` union, and the item lookup used a non-existent `ProjectV2SingleSelectFieldValue` type with an `option` field. Both now use `ProjectV2FieldCommon` and `ProjectV2ItemFieldSingleSelectValue`/`optionId`, so the sync can read and compare Status values.
+- Status aliases now include `Unchecked/Unassigned` and `Closed/Not passed`, the labels on project #7. Cards waiting on a first review and closed submissions were previously skipped with a warning.
+- Event-triggered runs now ignore issues without `milestone-submission`, matching the reconcile filter.
+
+### Changed
+
+- The board item query reads `fieldValues(first: 50)` so the Status value is not truncated on a board with many populated fields.
+
+---
+
+## [0.13.0] - 2026-11-26 — Keep the Board and Tracker in Sync
+
+### Added
+
+- A `project-board-sync.yml` workflow sets the submission board's Status from issue labels on open, label, close, and reopen events, plus a weekly and manually triggered reconcile. It needs a `PROJECT_SYNC_TOKEN` repository secret (fine-grained token with `project` read/write and `issues` read) and is a no-op until that secret is added.
+- The Volunteer Guide now spells out the reviewer rules for verdict labels, closing resubmissions and duplicates, `duplicate` on passed issues, and submissions opened by hand, along with the board setup steps for the Systems Lead.
+
+### Fixed
+
+- A real `passed` label now wins over a stray `duplicate` in both the submission tracker and the hourly builder snapshot, so a mislabeled pass is still counted.
+
+---
+
+## [0.12.5] - 2026-11-25 — Automated Review SLA Reminders
+
+### Added
+
+- `sla-nag.yml` runs daily and automates the Review Escalation Policy in the volunteer guide. It posts a day 5 moderator ping and a day 7 System Lead escalation on `ready-for-review` issues, mirrored to Discord, and a day 7 nudge on idle `needs-improvement` issues. Each stage comments once per review cycle, a failure on one issue does not stop the rest, and a `dry_run` dispatch input logs without posting.
+
+---
+
+## [0.12.3] - 2026-11-24 — Tracker Reads Closed Dates from the Snapshot
+
+### Fixed
+
+- The 0.12.2 fix checked each issue's `state`, but the published progress snapshot keeps `closed_at` and not `state`, so the live tracker still showed closed issues as pending. An issue now counts as closed when it has a `closed_at` date as well as when its `state` is closed. The live review queue drops from 42 pending issues to the 5 that are really waiting.
 
 ---
 
@@ -22,6 +82,16 @@ All notable changes to this repository are recorded here.
 ### Changed
 
 - The status and filtering rules moved into `docs/assets/progress-snapshot.js` (`issueStatus`, `isCountable`) so they are unit-tested, and the status filter gains a "Closed (not passed)" option.
+
+---
+
+## [0.12.1] - 2026-11-20 — Cohort 1 Closing Dates
+
+### Changed
+
+- The M6 deadline moves from December 6 to **December 11, 2026, 11:59 PM PHT**, the official end of Cohort 1, in both `.github/milestone-deadlines.json` (bot late notices) and `docs/data/milestone-deadlines.json` (homepage timeline).
+- `cohorts/2026/README.md` now lists the December 11 end, Demo Day on Saturday, December 12 from 7 PM PHT online on Discord, and what happens after December 11.
+- The root `README.md` and the homepage hero (`docs/index.html`) now give the cohort as June – December 2026.
 
 ---
 
