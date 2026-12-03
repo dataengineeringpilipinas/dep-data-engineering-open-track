@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:21:04Z",
+  "generated_at": "2026-12-03T18:12:15Z",
   "issues": [
     {
       "body": "### Builder Name\n\nFroncoyz Verano\n\n### Cohort\n\n2026-A\n\n### GitHub Repo URL\n\nhttps://github.com/Connette/dep-starter-kit\n\n### Commit Hash\n\n1f5ca9de0899a3f75af3ac02b1ad601832e7b130\n\n### Self-Check\n\n- [x] My repo is public and accessible via the URL above.\n- [x] My README exists and describes the project problem and data source.\n- [x] The commit hash above points to my latest submission snapshot.",
@@ -4890,7 +4890,7 @@
     },
     {
       "body": "### Builder Name\n\nVhon Raven Dingal\n\n### Cohort\n\n2026-A\n\n### GitHub Repo URL\n\nhttps://github.com/vn0raven/dep-data-engineering-vn0raven\n\n### Commit Hash\n\n2b104d8\n\n### Live Project URL\n\nhttps://vn0raven.github.io/dep-data-engineering-vn0raven/observatory/\n\n### Self-Check\n\n- [x] `dashboard/index.html` exists in my repo.\n- [x] The live URL above loads correctly in a browser.\n- [x] `requirements.txt` is complete and up to date.\n- [x] My README includes the live URL and a project summary.\n- [x] I have a short demo script or presentation ready.\n- [x] The commit hash above points to my latest submission snapshot.",
-      "closed_at": null,
+      "closed_at": "2026-12-02T20:39:48Z",
       "created_at": "2026-11-23T11:02:15Z",
       "html_url": "https://github.com/dataengineeringpilipinas/dep-data-engineering-open-track/issues/264",
       "labels": [
@@ -4898,7 +4898,7 @@
           "name": "milestone-submission"
         },
         {
-          "name": "needs-improvement"
+          "name": "passed"
         },
         {
           "name": "M6"
@@ -4907,7 +4907,7 @@
       "number": 264,
       "pull_request": false,
       "title": "[M6] Vhon Raven Dingal — Davao Transport Data Observatory",
-      "updated_at": "2026-11-27T07:32:11Z",
+      "updated_at": "2026-12-02T20:39:50Z",
       "user": {
         "login": "vn0raven"
       }
