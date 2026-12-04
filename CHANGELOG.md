@@ -4,6 +4,18 @@ All notable changes to this repository are recorded here.
 
 ---
 
+## [0.13.4] - 2026-12-04 — Cohort 1 Closing Update on the Homepage
+
+### Added
+
+- A featured homepage update in `docs/data/updates.json` announces the Cohort 1 close (Friday, December 11, 11:59 PM PHT) and Demo Day (Saturday, December 12, 7 PM PHT, on Discord): what stays open after the close, the 15-minute slot format, the December 9 sign-up, optional YouTube demo recordings for the cohort website, and the first three M6 finishers. Its link opens the DEP Discord, and the post points builders to the #open-builders channel.
+
+### Changed
+
+- The September 6 community spotlight is no longer featured, so only one update is featured at a time.
+
+---
+
 ## [0.13.3] - 2026-11-27 — Board Sync Logic Has Regression Tests
 
 ### Added
