@@ -4,6 +4,18 @@ All notable changes to this repository are recorded here.
 
 ---
 
+## [0.14.1] - 2026-12-04 — Waitlist Held Until Cohort 2
+
+### Changed
+
+- The waitlist application form and its FAQ entry (in `docs/FAQ.md` and on the site) are removed for now. Waitlist applications open when rolling Cohort 2 starts, and the form returns then, with a cohort-neutral Cohort field. The bug report form, the blank-issue setting and the Volunteer Guide backfill steps stay.
+
+### Fixed
+
+- `docs/changelog.html` has the divider between the 0.14.0 and 0.13.4 entries.
+
+---
+
 ## [0.14.0] - 2026-12-03 — Issue Intake Templates
 
 ### Added
