@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:42:24Z",
+  "generated_at": "2026-12-05T01:49:12Z",
   "issues": [
     {
       "body": "### Builder Name\n\nFroncoyz Verano\n\n### Cohort\n\n2026-A\n\n### GitHub Repo URL\n\nhttps://github.com/Connette/dep-starter-kit\n\n### Commit Hash\n\n1f5ca9de0899a3f75af3ac02b1ad601832e7b130\n\n### Self-Check\n\n- [x] My repo is public and accessible via the URL above.\n- [x] My README exists and describes the project problem and data source.\n- [x] The commit hash above points to my latest submission snapshot.",
@@ -4985,6 +4985,30 @@
       "updated_at": "2026-12-04T07:20:36Z",
       "user": {
         "login": "Kaigosama"
+      }
+    },
+    {
+      "body": "### Builder Name\n\nNaehum Dela Cruz\n\n### Cohort\n\n2026-A\n\n### GitHub Repo URL\n\nhttps://github.com/Naehum-Dela-Cruz/dep-data-engineering-naehum\n\n### Commit Hash\n\nf6fa20403daab54dcb1576bf3c17bf6cc3aed376\n\n### Live Project URL\n\nhttps://www.naehum-dela-cruz.dev/dep-data-engineering-naehum/\n\n### Self-Check\n\n- [x] `dashboard/index.html` exists in my repo.\n- [x] The live URL above loads correctly in a browser.\n- [x] `requirements.txt` is complete and up to date.\n- [x] My README includes the live URL and a project summary.\n- [x] I have a short demo script or presentation ready.\n- [x] The commit hash above points to my latest submission snapshot.",
+      "closed_at": null,
+      "created_at": "2026-12-04T23:22:53Z",
+      "html_url": "https://github.com/dataengineeringpilipinas/dep-data-engineering-open-track/issues/273",
+      "labels": [
+        {
+          "name": "milestone-submission"
+        },
+        {
+          "name": "M6"
+        },
+        {
+          "name": "ready-for-review"
+        }
+      ],
+      "number": 273,
+      "pull_request": false,
+      "title": "[M6] Naehum Dela Cruz — MassKara Festival Google Trends Interest & MNL-BCD Travel Price Surge Tracker",
+      "updated_at": "2026-12-04T23:23:18Z",
+      "user": {
+        "login": "Naehum-Dela-Cruz"
       }
     }
   ]

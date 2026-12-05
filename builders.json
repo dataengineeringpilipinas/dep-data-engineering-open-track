@@ -1,6 +1,6 @@
 {
   "cohort": "2026-A",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "source": "GitHub milestone-submission issues + enrolled-participants.json",
   "builders": [
     {
@@ -143,7 +143,7 @@
       "startDate": "2026-06-22",
       "activeWeek": "W24",
       "currentMilestone": 6,
-      "milestonesSubmitted": 6,
+      "milestonesSubmitted": 7,
       "milestonesPassed": 6,
       "phase": "Packaging & Deployment"
     },
