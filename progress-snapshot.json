@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:53:31Z",
+  "generated_at": "2026-12-06T17:54:22Z",
   "issues": [
     {
       "body": "### Builder Name\n\nFroncoyz Verano\n\n### Cohort\n\n2026-A\n\n### GitHub Repo URL\n\nhttps://github.com/Connette/dep-starter-kit\n\n### Commit Hash\n\n1f5ca9de0899a3f75af3ac02b1ad601832e7b130\n\n### Self-Check\n\n- [x] My repo is public and accessible via the URL above.\n- [x] My README exists and describes the project problem and data source.\n- [x] The commit hash above points to my latest submission snapshot.",
@@ -5009,6 +5009,57 @@
       "updated_at": "2026-12-05T11:50:35Z",
       "user": {
         "login": "Naehum-Dela-Cruz"
+      }
+    },
+    {
+      "body": "### Builder Name\n\nMark Cabael\n\n### Cohort\n\n2026-A\n\n### GitHub Repo URL\n\nhttps://github.com/MCabs28/dep-data-engineering-mark-cabael\n\n### Commit Hash\n\n2c6448018e0eb02c09515ab3b697f0cf610cb452\n\n### Live Project URL\n\nhttps://mcabs28.github.io/dep-data-engineering-mark-cabael/dashboard/\n\n### Self-Check\n\n- [x] `dashboard/index.html` exists in my repo.\n- [x] The live URL above loads correctly in a browser.\n- [x] `requirements.txt` is complete and up to date.\n- [x] My README includes the live URL and a project summary.\n- [x] I have a short demo script or presentation ready.\n- [x] The commit hash above points to my latest submission snapshot.",
+      "closed_at": null,
+      "created_at": "2026-12-06T10:50:35Z",
+      "html_url": "https://github.com/dataengineeringpilipinas/dep-data-engineering-open-track/issues/274",
+      "labels": [
+        {
+          "name": "milestone-submission"
+        },
+        {
+          "name": "M6"
+        },
+        {
+          "name": "ready-for-review"
+        }
+      ],
+      "number": 274,
+      "pull_request": false,
+      "title": "[M6] Mark Cabael — BahaPredict: Building an Automated Regional Weather Data Pipeline in the Philippines",
+      "updated_at": "2026-12-06T10:50:50Z",
+      "user": {
+        "login": "MCabs28"
+      }
+    },
+    {
+      "body": "### Builder Name\n\nJimwell Bryll Santos\n\n### Cohort\n\n2026-A\n\n### GitHub Repo URL\n\nhttps://github.com/jimwellbryllsantos-dot/dep-data-engineering-jimwellbryllsantos\n\n### Commit Hash\n\n4f750e1f776182240b3aef129b9bf2f6e8a5890d\n\n### Which path did you take?\n\nPath B — Advanced EDA & Stakeholder Track\n\n### Notes (optional)\n\n_No response_\n\n### Self-Check (both paths)\n\n- [x] `requirements.txt` is up to date with all dependencies.\n- [x] `notebooks/` contains analysis or model notebooks.\n- [x] `data/processed/` contains all output files needed for the next phase.\n- [x] The commit hash above points to my latest submission snapshot.\n\n### Path A Additional Checks (skip if Path B)\n\n- [ ] Model results or predictions are saved to `output/` or `data/processed/`.\n- [ ] Model metrics and assumptions are documented in the notebook or README.\n\n### Path B Additional Checks (skip if Path A)\n\n- [x] Segmentation or advanced EDA outputs are saved.\n- [x] A stakeholder brief or KPI summary is included.",
+      "closed_at": null,
+      "created_at": "2026-12-06T11:57:04Z",
+      "html_url": "https://github.com/dataengineeringpilipinas/dep-data-engineering-open-track/issues/275",
+      "labels": [
+        {
+          "name": "milestone-submission"
+        },
+        {
+          "name": "M5"
+        },
+        {
+          "name": "ready-for-review"
+        },
+        {
+          "name": "late-submission"
+        }
+      ],
+      "number": 275,
+      "pull_request": false,
+      "title": "[M5] Jimwell Bryll Santos — Bata, Bata, Saan Ka Nagmula? From Birthplace to Opportunity: Building Provincial Opportunity Index for the Philippines",
+      "updated_at": "2026-12-06T11:57:55Z",
+      "user": {
+        "login": "jimwellbryllsantos-dot"
       }
     }
   ]
