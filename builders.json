@@ -1,6 +1,6 @@
 {
   "cohort": "2026-A",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "source": "GitHub milestone-submission issues + enrolled-participants.json",
   "builders": [
     {
@@ -366,13 +366,13 @@
     {
       "name": "Guiang, Tristan Kier, D.",
       "github": "https://github.com/Kaigosama",
-      "status": "In progress",
+      "status": "Completed",
       "projectTopic": "National Underemployment Forecast: Is Philippine Economic Growth Creating Real Jobs?",
       "startDate": "2026-06-22",
       "activeWeek": "W24",
       "currentMilestone": 6,
       "milestonesSubmitted": 7,
-      "milestonesPassed": 6,
+      "milestonesPassed": 7,
       "phase": "Packaging & Deployment"
     },
     {
