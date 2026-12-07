@@ -1,6 +1,6 @@
 {
   "cohort": "2026-A",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "source": "GitHub milestone-submission issues + enrolled-participants.json",
   "builders": [
     {
@@ -130,21 +130,21 @@
       "projectTopic": "Bata, Bata, Saan Ka Nagmula? From Birthplace to Opportunity: Building Provincial Opportunity Index for the Philippines",
       "startDate": "2026-06-22",
       "activeWeek": "W24",
-      "currentMilestone": 5,
+      "currentMilestone": 6,
       "milestonesSubmitted": 6,
-      "milestonesPassed": 5,
-      "phase": "Non-Predictive"
+      "milestonesPassed": 6,
+      "phase": "Packaging & Deployment"
     },
     {
       "name": "Dela Cruz, Naehum, D.",
       "github": "https://github.com/Naehum-Dela-Cruz",
-      "status": "In progress",
+      "status": "Completed",
       "projectTopic": "MassKara Festival Google Trends Interest & MNL-BCD Travel Price Surge Tracker",
       "startDate": "2026-06-22",
       "activeWeek": "W24",
       "currentMilestone": 6,
       "milestonesSubmitted": 7,
-      "milestonesPassed": 6,
+      "milestonesPassed": 7,
       "phase": "Packaging & Deployment"
     },
     {
