@@ -80,6 +80,23 @@
                     <a href="https://github.com/dataengineeringpilipinas/dep-data-engineering-open-track/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">View raw on GitHub ↗</a>
                 </p>
 
+                <!-- 0.14.2 -->
+                <div class="cl-version">
+                    <div class="cl-version-header">
+                        <span class="cl-version-number">0.14.2</span>
+                        <span class="cl-version-date">2026-12-04</span>
+                        <span class="cl-version-tag">Repair Preserves a Passed Submission</span>
+                    </div>
+                    <div class="cl-group">
+                        <p class="cl-group-label fixed">Fixed</p>
+                        <ul class="cl-items">
+                            <li><code>milestone-repair.yml</code> now treats a <code>passed</code> issue as an already-passed submission even when it also carries a stray <code>duplicate</code> label, matching the tracker and builder snapshot. The canonical-issue selection moved into <code>milestone_logic.js</code> and has a Node regression test.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <hr class="cl-divider" />
+
                 <!-- 0.14.1 -->
                 <div class="cl-version">
                     <div class="cl-version-header">

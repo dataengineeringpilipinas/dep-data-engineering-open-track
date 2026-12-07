@@ -44,6 +44,7 @@ jobs:
         with:
           script: |
             const fs = require('fs');
+            const policy = require(`${process.env.GITHUB_WORKSPACE}/.github/scripts/milestone_logic.js`);
             const milestone = process.env.TARGET_MILESTONE;
             const dryRun = process.env.DRY_RUN === 'true';
             const deadlines = JSON.parse(fs.readFileSync('.github/milestone-deadlines.json', 'utf8'));
@@ -87,19 +88,11 @@ jobs:
             const canonicalIssues = [];
             const report = [];
             for (const [login, candidates] of groups.entries()) {
-              const completed = issues
-                .filter(issue => issue.user.login.toLowerCase() === login)
-                .filter(issue => issue.labels.some(label => label.name === 'passed'))
-                .filter(issue => !issue.labels.some(label => label.name === 'duplicate'))
-                .sort((a, b) => {
-                  const byDate = new Date(a.created_at) - new Date(b.created_at);
-                  return byDate || a.number - b.number;
-                });
-              const alreadyPassed = completed.length > 0;
-              const canonical = alreadyPassed ? completed[0] : candidates.sort((a, b) => {
-                const byDate = new Date(b.created_at) - new Date(a.created_at);
-                return byDate || b.number - a.number;
-              })[0];
+              const { canonical, alreadyPassed } = policy.selectRepairCanonical({
+                issues,
+                candidates,
+                login,
+              });
               const related = issues.filter(issue => {
                 if (issue.number === canonical.number) return false;
                 if (issue.user.login.toLowerCase() !== login) return false;

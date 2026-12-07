@@ -4,6 +4,14 @@ All notable changes to this repository are recorded here.
 
 ---
 
+## [0.14.2] - 2026-12-04 — Repair Preserves a Passed Submission
+
+### Fixed
+
+- `milestone-repair.yml` now treats a `passed` issue as an already-passed submission even when it also carries a stray `duplicate` label, matching the tracker and builder snapshot. The canonical-issue selection moved into `milestone_logic.js` and has a Node regression test.
+
+---
+
 ## [0.14.1] - 2026-12-04 — Waitlist Held Until Cohort 2
 
 ### Changed
