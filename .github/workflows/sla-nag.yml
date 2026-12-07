@@ -30,6 +30,11 @@ jobs:
           DRY_RUN: ${{ inputs.dry_run || 'false' }}
         with:
           script: |
+            if (Date.now() >= Date.parse('2026-12-12T00:00:00+08:00')) {
+              core.info('Cohort 1 review reminders ended after December 11 PHT.');
+              return;
+            }
+
             const DRY = process.env.DRY_RUN === 'true';
             const DAY = 86400000;
 

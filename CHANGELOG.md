@@ -4,6 +4,18 @@ All notable changes to this repository are recorded here.
 
 ---
 
+## [0.14.3] - 2026-12-07
+
+### Changed
+
+- Review reminders stop at midnight on December 12 PHT, after the Cohort 1 close. The reminder workflow exits before fetching enrollment data or calling GitHub and Discord. Milestone checks and `/recheck` stay available.
+
+### Added
+
+- Node regression tests exercise the reminder workflow immediately before the cutoff and at or after it. CI runs these tests.
+
+---
+
 ## [0.14.2] - 2026-12-04 — Repair Preserves a Passed Submission
 
 ### Fixed
