@@ -17,6 +17,7 @@ LOGIC_MODULE = "milestone_logic.js"
 LOGIC_CONSUMERS = (
     "_milestone-evaluate.yml",
     "milestone-recheck.yml",
+    "milestone-repair.yml",
     "milestone-verdict.yml",
     "notify-reviewer.yml",
 )

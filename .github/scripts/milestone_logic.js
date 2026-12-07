@@ -97,6 +97,48 @@ function decideState({ snapshotOk, prerequisiteOk }) {
   return "ready-for-review";
 }
 
+function labelNames(issue) {
+  return (issue.labels || []).map((label) =>
+    typeof label === "string" ? label : label.name,
+  );
+}
+
+function hasLabel(issue, name) {
+  return labelNames(issue).includes(name);
+}
+
+function byCreatedAtAsc(a, b) {
+  return new Date(a.created_at) - new Date(b.created_at) || a.number - b.number;
+}
+
+function byCreatedAtDesc(a, b) {
+  return new Date(b.created_at) - new Date(a.created_at) || b.number - a.number;
+}
+
+/**
+ * Choose the canonical issue for a builder during repair.
+ *
+ * A real pass wins over a stray ``duplicate`` label, matching the tracker and
+ * builder snapshot. When no passed issue exists, the latest gate-blocked
+ * candidate is canonical.
+ */
+function selectRepairCanonical({ issues, candidates, login }) {
+  const normalized = String(login || "").toLowerCase();
+  const passed = (issues || [])
+    .filter(
+      (issue) =>
+        String((issue.user && issue.user.login) || "").toLowerCase() ===
+        normalized,
+    )
+    .filter((issue) => hasLabel(issue, "passed"))
+    .sort(byCreatedAtAsc);
+  if (passed.length) {
+    return { canonical: passed[0], alreadyPassed: true };
+  }
+  const fallback = [...(candidates || [])].sort(byCreatedAtDesc);
+  return { canonical: fallback[0] || null, alreadyPassed: false };
+}
+
 module.exports = {
   MILESTONES,
   STATE_LABELS,
@@ -112,4 +154,5 @@ module.exports = {
   extractRecheckHash,
   isAuthorizedCommenter,
   decideState,
+  selectRepairCanonical,
 };

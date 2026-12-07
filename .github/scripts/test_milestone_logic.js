@@ -15,6 +15,7 @@ const {
   nextMilestone,
   parseTimestamp,
   previousMilestone,
+  selectRepairCanonical,
 } = require("./milestone_logic.js");
 
 test("extractField reads GitHub issue-form headings", () => {
@@ -125,4 +126,88 @@ test("decideState maps check outcomes to labels", () => {
     decideState({ snapshotOk: true, prerequisiteOk: true }),
     "ready-for-review",
   );
+});
+
+const label = (name) => ({ name });
+
+function issue(number, login, createdAt, names) {
+  return {
+    number,
+    user: { login },
+    created_at: createdAt,
+    labels: names.map(label),
+  };
+}
+
+test("selectRepairCanonical prefers a passed issue over a stray duplicate", () => {
+  const passed = issue(10, "Ada", "2026-01-01T00:00:00Z", [
+    "milestone-submission",
+    "passed",
+    "duplicate",
+  ]);
+  const blocked = issue(11, "Ada", "2026-01-02T00:00:00Z", [
+    "milestone-submission",
+    "duplicate",
+  ]);
+  const result = selectRepairCanonical({
+    issues: [passed, blocked],
+    candidates: [blocked],
+    login: "ada",
+  });
+  assert.equal(result.alreadyPassed, true);
+  assert.equal(result.canonical.number, 10);
+});
+
+test("selectRepairCanonical does not treat an unpassed duplicate as a pass", () => {
+  const duplicate = issue(20, "Ada", "2026-01-01T00:00:00Z", [
+    "milestone-submission",
+    "duplicate",
+  ]);
+  const result = selectRepairCanonical({
+    issues: [duplicate],
+    candidates: [duplicate],
+    login: "ada",
+  });
+  assert.equal(result.alreadyPassed, false);
+  assert.equal(result.canonical.number, 20);
+});
+
+test("selectRepairCanonical falls back to the latest candidate without a pass", () => {
+  const older = issue(30, "Ada", "2026-01-01T00:00:00Z", []);
+  const newer = issue(31, "Ada", "2026-01-02T00:00:00Z", []);
+  const result = selectRepairCanonical({
+    issues: [older, newer],
+    candidates: [older, newer],
+    login: "Ada",
+  });
+  assert.equal(result.alreadyPassed, false);
+  assert.equal(result.canonical.number, 31);
+});
+
+test("selectRepairCanonical ignores another builder's pass", () => {
+  const other = issue(40, "Grace", "2026-01-01T00:00:00Z", ["passed"]);
+  const mine = issue(41, "Ada", "2026-01-02T00:00:00Z", ["duplicate"]);
+  const result = selectRepairCanonical({
+    issues: [other, mine],
+    candidates: [mine],
+    login: "ada",
+  });
+  assert.equal(result.alreadyPassed, false);
+  assert.equal(result.canonical.number, 41);
+});
+
+test("selectRepairCanonical picks the earliest pass and breaks ties by number", () => {
+  const later = issue(52, "Ada", "2026-01-03T00:00:00Z", [
+    "passed",
+    "duplicate",
+  ]);
+  const tieB = issue(51, "Ada", "2026-01-01T00:00:00Z", ["passed"]);
+  const tieA = issue(50, "Ada", "2026-01-01T00:00:00Z", ["passed"]);
+  const result = selectRepairCanonical({
+    issues: [later, tieB, tieA],
+    candidates: [],
+    login: "ada",
+  });
+  assert.equal(result.alreadyPassed, true);
+  assert.equal(result.canonical.number, 50);
 });
