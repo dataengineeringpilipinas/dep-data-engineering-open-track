@@ -80,6 +80,29 @@
                     <a href="https://github.com/dataengineeringpilipinas/dep-data-engineering-open-track/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">View raw on GitHub ↗</a>
                 </p>
 
+                <!-- 0.14.3 -->
+                <div class="cl-version">
+                    <div class="cl-version-header">
+                        <span class="cl-version-number">0.14.3</span>
+                        <span class="cl-version-date">2026-12-07</span>
+                        <span class="cl-version-tag">Cohort 1 reminder cutoff</span>
+                    </div>
+                    <div class="cl-group">
+                        <p class="cl-group-label changed">Changed</p>
+                        <ul class="cl-items">
+                            <li>Review reminders stop at midnight on December 12 PHT, after the Cohort 1 close. The reminder workflow exits before fetching enrollment data or calling GitHub and Discord. Milestone checks and <code>/recheck</code> stay available.</li>
+                        </ul>
+                    </div>
+                    <div class="cl-group">
+                        <p class="cl-group-label added">Added</p>
+                        <ul class="cl-items">
+                            <li>Node regression tests exercise the reminder workflow immediately before the cutoff and at or after it. CI runs these tests.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <hr class="cl-divider" />
+
                 <!-- 0.14.2 -->
                 <div class="cl-version">
                     <div class="cl-version-header">

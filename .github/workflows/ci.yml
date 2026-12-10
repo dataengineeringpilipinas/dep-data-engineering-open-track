@@ -53,3 +53,6 @@ jobs:
 
       - name: Run board sync tests
         run: node --test .github/scripts/test_board_sync.js
+
+      - name: Run review reminder cutoff tests
+        run: node --test .github/scripts/test_sla_nag.js
