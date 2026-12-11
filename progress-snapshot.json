@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:04:46Z",
+  "generated_at": "2026-12-11T03:32:03Z",
   "issues": [
     {
       "body": "### Builder Name\n\nFroncoyz Verano\n\n### Cohort\n\n2026-A\n\n### GitHub Repo URL\n\nhttps://github.com/Connette/dep-starter-kit\n\n### Commit Hash\n\n1f5ca9de0899a3f75af3ac02b1ad601832e7b130\n\n### Self-Check\n\n- [x] My repo is public and accessible via the URL above.\n- [x] My README exists and describes the project problem and data source.\n- [x] The commit hash above points to my latest submission snapshot.",
@@ -4676,7 +4676,7 @@
       "number": 241,
       "pull_request": false,
       "title": "[M6] Michael Bacus — Can Publicly Available Data Reveal Unusual Patterns in DPWH Flood Control Projects? (2022–2025)",
-      "updated_at": "2026-12-09T13:06:55Z",
+      "updated_at": "2026-12-11T02:00:25Z",
       "user": {
         "login": "michaelbacus-lab"
       }
@@ -5013,7 +5013,7 @@
     },
     {
       "body": "### Builder Name\n\nMark Cabael\n\n### Cohort\n\n2026-A\n\n### GitHub Repo URL\n\nhttps://github.com/MCabs28/dep-data-engineering-mark-cabael\n\n### Commit Hash\n\n2c6448018e0eb02c09515ab3b697f0cf610cb452\n\n### Live Project URL\n\nhttps://mcabs28.github.io/dep-data-engineering-mark-cabael/dashboard/\n\n### Self-Check\n\n- [x] `dashboard/index.html` exists in my repo.\n- [x] The live URL above loads correctly in a browser.\n- [x] `requirements.txt` is complete and up to date.\n- [x] My README includes the live URL and a project summary.\n- [x] I have a short demo script or presentation ready.\n- [x] The commit hash above points to my latest submission snapshot.",
-      "closed_at": null,
+      "closed_at": "2026-12-10T16:29:36Z",
       "created_at": "2026-12-06T10:50:35Z",
       "html_url": "https://github.com/dataengineeringpilipinas/dep-data-engineering-open-track/issues/274",
       "labels": [
@@ -5021,7 +5021,7 @@
           "name": "milestone-submission"
         },
         {
-          "name": "needs-improvement"
+          "name": "passed"
         },
         {
           "name": "M6"
@@ -5030,7 +5030,7 @@
       "number": 274,
       "pull_request": false,
       "title": "[M6] Mark Cabael — BahaPredict: Building an Automated Regional Weather Data Pipeline in the Philippines",
-      "updated_at": "2026-12-07T09:16:15Z",
+      "updated_at": "2026-12-10T16:29:37Z",
       "user": {
         "login": "MCabs28"
       }
@@ -5060,6 +5060,30 @@
       "updated_at": "2026-12-07T12:35:52Z",
       "user": {
         "login": "jimwellbryllsantos-dot"
+      }
+    },
+    {
+      "body": "### Builder Name\n\nAaron Creed Celindro\n\n### Cohort\n\nOpen Track\n\n### GitHub Repo URL\n\nhttps://github.com/credough/dep-data-engineering-open-track-aaron-celindro\n\n### Commit Hash\n\n3b81c99aabe8f1acd6c11fd5e02f0bf51e808875\n\n### Live Project URL\n\nhttps://credough.github.io/dep-data-engineering-open-track-aaron-celindro/\n\n### Self-Check\n\n- [x] `dashboard/index.html` exists in my repo.\n- [x] The live URL above loads correctly in a browser.\n- [x] `requirements.txt` is complete and up to date.\n- [x] My README includes the live URL and a project summary.\n- [x] I have a short demo script or presentation ready.\n- [x] The commit hash above points to my latest submission snapshot.",
+      "closed_at": "2026-12-10T16:29:14Z",
+      "created_at": "2026-12-10T14:31:21Z",
+      "html_url": "https://github.com/dataengineeringpilipinas/dep-data-engineering-open-track/issues/278",
+      "labels": [
+        {
+          "name": "milestone-submission"
+        },
+        {
+          "name": "passed"
+        },
+        {
+          "name": "M6"
+        }
+      ],
+      "number": 278,
+      "pull_request": false,
+      "title": "[M6] Aaron Creed Celindro — Philippine Fuel Price Data Pipeline",
+      "updated_at": "2026-12-10T16:29:16Z",
+      "user": {
+        "login": "credough"
       }
     }
   ]
