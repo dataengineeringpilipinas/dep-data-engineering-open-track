@@ -56,3 +56,6 @@ jobs:
 
       - name: Run review reminder cutoff tests
         run: node --test .github/scripts/test_sla_nag.js
+
+      - name: Run recorded demo tests
+        run: node --test .github/scripts/test_demo_videos.js

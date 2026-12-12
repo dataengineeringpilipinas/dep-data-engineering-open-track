@@ -8,7 +8,7 @@
             content="Onboarding site for the DEP Engineering Program (Open Track) 2026 Cohort, a community-powered build sprint by Data Engineering Pilipinas."
         />
         <title>DEP Engineering Program</title>
-        <link rel="stylesheet" href="assets/site.css?v=12" />
+        <link rel="stylesheet" href="assets/site.css?v=13" />
     </head>
     <body>
         <a class="skip-link" href="#main">Skip to content</a>
@@ -401,6 +401,41 @@
                     aria-live="polite"
                 >
                     <p class="builder-empty">Loading projects...</p>
+                </div>
+            </section>
+
+            <section
+                class="content-band projects-band"
+                id="demos"
+                aria-labelledby="demos-title"
+            >
+                <div class="section-heading">
+                    <p class="section-label">Demo Day</p>
+                    <h2 class="section-h2" id="demos-title">
+                        Recorded <em>demos.</em>
+                    </h2>
+                    <p class="section-sub">
+                        Builders can record a polished demo of up to 15 minutes
+                        ahead of Demo Day and post it on their own YouTube
+                        channel. Read the
+                        <a
+                            href="https://github.com/dataengineeringpilipinas/dep-data-engineering-open-track/blob/main/docs/RECORDED_DEMO_GUIDE.md"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            >recorded demo guide<span class="sr-only">
+                                (opens in new tab)</span
+                            ></a
+                        >
+                        for what to cover and how to send us the link.
+                    </p>
+                </div>
+
+                <div
+                    class="project-grid"
+                    data-demo-videos
+                    aria-live="polite"
+                >
+                    <p class="builder-empty">Loading demos...</p>
                 </div>
             </section>
 
@@ -1225,5 +1260,6 @@
         </footer>
 
         <script src="assets/site.js?v=12"></script>
+        <script src="assets/demo-videos.js?v=1"></script>
     </body>
 </html>
