@@ -4,6 +4,15 @@ All notable changes to this repository are recorded here.
 
 ---
 
+## [0.15.0] - 2026-12-12 — Recorded Demos
+
+### Added
+
+- Builders can record a demo of up to 15 minutes, post it on their own YouTube channel, and have it embedded in a new Recorded demos section on the homepage (`#demos`). `docs/RECORDED_DEMO_GUIDE.md` covers what to show, a secrets check before upload, YouTube settings and how to send the link.
+- Volunteers add videos to `docs/data/demo-videos.json`. `docs/assets/demo-videos.js` accepts only YouTube video links and embeds them through the privacy-enhanced `youtube-nocookie.com` player, loaded lazily. Node tests cover link parsing, escaping and the data file, and CI runs them.
+
+---
+
 ## [0.14.3] - 2026-12-07
 
 ### Changed
