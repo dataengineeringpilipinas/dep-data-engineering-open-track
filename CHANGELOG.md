@@ -4,6 +4,14 @@ All notable changes to this repository are recorded here.
 
 ---
 
+## [0.15.1] - 2026-12-13 — Demo Guide Video
+
+### Added
+
+- The Recorded demos section now opens with a two-minute how-to video, posted on YouTube, that walks builders through planning, recording, the secrets check, upload settings and sending the link. Entries in `docs/data/demo-videos.json` can set an optional `guideUrl`, shown as a "Read the guide" link, with a Node test. Demo cards now keep a column width (two per row on desktop) instead of one card stretching across the section.
+
+---
+
 ## [0.15.0] - 2026-12-12 — Recorded Demos
 
 ### Added

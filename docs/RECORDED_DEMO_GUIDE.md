@@ -66,4 +66,4 @@ Add an entry to [`docs/data/demo-videos.json`](data/demo-videos.json) and open a
 }
 ```
 
-`name`, `project` and `youtubeUrl` are required. Any normal YouTube video link works (`youtube.com/watch?v=…`, `youtu.be/…`, `/shorts/…`, `/live/…`); channels, playlists and other sites are rejected. CI checks every link in the file. Before merging, open the video and check that it's the builder's own upload and shows no secrets.
+`name`, `project` and `youtubeUrl` are required. `guideUrl` is optional and shows a "Read the guide" link; use it for how-to videos rather than builder demos. Any normal YouTube video link works (`youtube.com/watch?v=…`, `youtu.be/…`, `/shorts/…`, `/live/…`); channels, playlists and other sites are rejected. CI checks every link in the file. Before merging, open the video and check that it's the builder's own upload and shows no secrets.

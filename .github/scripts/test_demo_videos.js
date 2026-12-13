@@ -65,6 +65,21 @@ test("renderCard embeds only the privacy-enhanced YouTube player", () => {
   assert.match(html, /By Juan Dela Cruz · 2026-A/);
 });
 
+test("renderCard shows an optional guide link and drops unsafe ones", () => {
+  const html = renderCard({
+    name: "DEP Open Track team",
+    project: "How to Record and Share Your Demo",
+    youtubeUrl: `https://youtu.be/${ID}`,
+    guideUrl: "https://github.com/example/repo/blob/main/GUIDE.md",
+  });
+  assert.match(html, /href="https:\/\/github\.com\/example\/repo\/blob\/main\/GUIDE\.md"[^>]*>Read the guide/);
+  assert.doesNotMatch(html, /Source repo/);
+  assert.doesNotMatch(
+    renderCard({ name: "A", project: "B", youtubeUrl: `https://youtu.be/${ID}`, guideUrl: "javascript:alert(1)" }),
+    /Read the guide/,
+  );
+});
+
 test("renderCard skips entries without a valid YouTube link", () => {
   assert.equal(renderCard({ name: "A", youtubeUrl: "https://vimeo.com/1" }), "");
   assert.equal(renderCard(null), "");
