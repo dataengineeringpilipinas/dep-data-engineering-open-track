@@ -87,6 +87,7 @@
 
     const liveUrl = safeExternalUrl(video.liveUrl);
     const repoUrl = safeExternalUrl(video.repoUrl);
+    const guideUrl = safeExternalUrl(video.guideUrl);
     const links = [
       `<a class="project-link" href="${watchUrl(id)}" target="_blank" rel="noopener noreferrer">Watch on YouTube<span class="sr-only"> (opens in new tab)</span></a>`,
       liveUrl
@@ -94,6 +95,9 @@
         : "",
       repoUrl
         ? `<a class="project-link" href="${escapeHtml(repoUrl)}" target="_blank" rel="noopener noreferrer">Source repo<span class="sr-only"> (opens in new tab)</span></a>`
+        : "",
+      guideUrl
+        ? `<a class="project-link" href="${escapeHtml(guideUrl)}" target="_blank" rel="noopener noreferrer">Read the guide<span class="sr-only"> (opens in new tab)</span></a>`
         : "",
     ]
       .filter(Boolean)

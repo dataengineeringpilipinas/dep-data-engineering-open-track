@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "name": "DEP Open Track team",
+    "project": "How to Record and Share Your Demo",
+    "youtubeUrl": "https://youtu.be/vauOdjCZfL0",
+    "summary": "A two-minute guide for builders: plan a demo of up to 15 minutes, record it, check for secrets, upload it to your own YouTube channel with embedding on, and send us the link. Cohort 1: pass M6 and submit your recorded demo by December 30, 2026, 11:59 PM PHT for the Certificate of Completion.",
+    "guideUrl": "https://github.com/dataengineeringpilipinas/dep-data-engineering-open-track/blob/main/docs/RECORDED_DEMO_GUIDE.md"
+  }
+]
