@@ -5,7 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="description" content="Changelog for the DEP Engineering Program — notable updates to the curriculum, submission system, and program infrastructure." />
         <title>Changelog — DEP Engineering Program</title>
-        <link rel="stylesheet" href="assets/site.css?v=12" />
+        <link rel="stylesheet" href="assets/site.css?v=13" />
         <style>
             #main { background: #F9FAFB; }
 
@@ -79,6 +79,24 @@
                     Notable updates to the curriculum, submission system, and program infrastructure.
                     <a href="https://github.com/dataengineeringpilipinas/dep-data-engineering-open-track/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">View raw on GitHub ↗</a>
                 </p>
+
+                <!-- 0.15.0 -->
+                <div class="cl-version">
+                    <div class="cl-version-header">
+                        <span class="cl-version-number">0.15.0</span>
+                        <span class="cl-version-date">2026-12-12</span>
+                        <span class="cl-version-tag">Recorded Demos</span>
+                    </div>
+                    <div class="cl-group">
+                        <p class="cl-group-label added">Added</p>
+                        <ul class="cl-items">
+                            <li>Builders can record a demo of up to 15 minutes, post it on their own YouTube channel, and have it embedded in a new Recorded demos section on the homepage (<code>#demos</code>). <code>docs/RECORDED_DEMO_GUIDE.md</code> covers what to show, a secrets check before upload, YouTube settings and how to send the link.</li>
+                            <li>Volunteers add videos to <code>docs/data/demo-videos.json</code>. <code>docs/assets/demo-videos.js</code> accepts only YouTube video links and embeds them through the privacy-enhanced <code>youtube-nocookie.com</code> player, loaded lazily. Node tests cover link parsing, escaping and the data file, and CI runs them.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <hr class="cl-divider" />
 
                 <!-- 0.14.3 -->
                 <div class="cl-version">
