@@ -1,5 +1,16 @@
 [
   {
+    "id": "2026-12-12-cohort1-certified-builders",
+    "title": "Cohort 1 Closes with Eight DEP Certified Builders",
+    "date": "2026-12-12T09:00:00+08:00",
+    "summary": "Cohort 1 of the DEP Open Track closed on December 11 with eight builders passing M6 and earning the DEP Certified Builder title. Builders showcased their projects at Demo Day on Saturday, December 12, on Discord.",
+    "summaryShort": "Cohort 1 closed Dec 11 with 8 DEP Certified Builders, the program's first.",
+    "content": "Cohort 1 of the DEP Open Track closed on Friday, December 11, at 11:59 PM PHT. Eight builders passed all seven milestones, M0 to M6, and shipped live, deployed data projects. They are the program's first DEP Certified Builders: Michael Bacus (flood control projects in DPWH data), Robert Tulagan (rice price spikes and typhoon warnings), Vhon Raven Dingal (Davao Transport Data Observatory), Kier Guiang (an underemployment forecast), Naehum Dela Cruz (MassKara Festival travel price surges), Mark Cabael (BahaPredict, a regional weather pipeline), Aaron Creed Celindro (Philippine fuel prices) and Lord Gideon Marin (connection-seeking on Philippine subreddits).\n\nCongratulations to all eight, and to every builder who built in public this cohort. Thank you to the volunteers who reviewed each milestone.\n\nDemo Day was held on Saturday, December 12, from 7 PM PHT on Discord. Thank you to everyone who watched, asked questions and cheered the builders on.\n\nThe close doesn't lock anything, and builders who are still working can still earn a certificate. Pass M6 and submit a recorded demo by Wednesday, December 30, 2026, 11:59 PM PHT to receive a Certificate of Completion. Builders who pass M4 or M5 by then receive a Certificate of Participation. Push your work, open your next milestone issue or comment /recheck <commit-hash> on an existing one, and message or tag us on Discord when it's ready so a reviewer can pick it up in time. The Recorded demos section on this site links to the guide for your video.\n\nIf you haven't yet, please fill in the builder feedback form we sent by email. It closes on December 16, and your answers shape Cohort 2.",
+    "callout": "Thank you to everyone who joined Demo Day on December 12. Stay in touch on the DEP Discord.",
+    "featured": true,
+    "link": "https://discord.com/invite/buDgydz7J9"
+  },
+  {
     "id": "2026-12-03-cohort1-closing-demo-day",
     "title": "Cohort 1 Closes December 11, and Demo Day Is December 12",
     "date": "2026-12-03T12:00:00+08:00",
@@ -7,7 +18,6 @@
     "summaryShort": "Cohort 1 closes Dec 11. Demo Day is Dec 12, 7 PM PHT, on Discord. Sign up by Dec 9.",
     "content": "After 24 weeks, Cohort 1 of the DEP Open Track closes on Friday, December 11, at 11:59 PM PHT. That is the last day to submit milestones for a guaranteed review. Three builders have already passed M6 with live, deployed projects: Michael Bacus, Robert Tulagan and Vhon Raven Dingal. Several more are close. Congratulations to everyone who has built in public this cohort.\n\nThe close doesn't lock anything. After December 11, you can keep using your milestone issues and comment /recheck <commit-hash> to re-run the checks. Volunteers may still review, but reviews are no longer guaranteed.\n\nDemo Day is on Saturday, December 12, from 7 PM PHT, on Discord. Each presenter gets a 15-minute slot: a 10-minute live demo, then 5 minutes of questions. Finished projects and work in progress are both welcome. Show what works, say what's next, and share one thing you learned. To present, answer \"Yes\" to question 7.6 in the builder feedback form or reply to the Demo Day post in the #open-builders channel on Discord by December 9. We'll send your slot time by December 10.\n\nLive demos can have glitches, so you can also record a polished demo of up to 15 minutes ahead of time. Post it on your own YouTube channel and send the link to the Demo Day hosts by December 11, and we'll feature it on the cohort website. You still present live on December 12.\n\nIf you haven't yet, please fill in the builder feedback form we sent by email on December 1 (check your spam folder if you can't find it). It closes on December 16, and your answers shape Cohort 2.",
     "callout": "Want to present? Sign up by December 9: answer \"Yes\" to question 7.6 in the builder feedback form, or reply to the Demo Day post in #open-builders on Discord.",
-    "featured": true,
     "link": "https://discord.com/invite/buDgydz7J9"
   },
   {

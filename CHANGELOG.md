@@ -21,6 +21,14 @@ All notable changes to this repository are recorded here.
 
 ---
 
+## [0.14.4] - 2026-12-12 — Cohort 1 Certified Builders
+
+### Added
+
+- A featured homepage update in `docs/data/updates.json` announces the Cohort 1 close with eight DEP Certified Builders (every builder who passed M6 by December 11, 11:59 PM PHT), names each builder and project, recaps Demo Day on December 12, and explains the certificates still open until December 30 (Completion for M6 plus a recorded demo, Participation for M4 or M5). The December 3 closing post stays as published and is no longer featured.
+
+---
+
 ## [0.14.3] - 2026-12-07
 
 ### Changed
