@@ -303,7 +303,8 @@ h1 {
 }
 
 h1 em,
-h2 em {
+h2 em,
+.section-h2 em {
   color: var(--gold-l);
   font-style: italic;
 }
@@ -2695,8 +2696,35 @@ a.changelog-version:hover {
   }
 }
 
+.demos-block {
+  margin-top: 96px;
+}
+
 .demo-grid {
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 460px), 1fr));
+}
+
+/* A single video spans the row like the project cards above it, with the
+   player beside the text instead of a half-width card. */
+.demo-grid > .demo-card:only-child {
+  grid-column: 1 / -1;
+}
+
+@media (min-width: 900px) {
+  .demo-grid > .demo-card:only-child {
+    align-items: start;
+    column-gap: 32px;
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  }
+
+  .demo-grid > .demo-card:only-child .demo-frame {
+    grid-row: 1 / span 5;
+  }
+
+  .demo-grid > .demo-card:only-child .project-links {
+    margin-top: 0;
+  }
 }
 
 .demo-frame {

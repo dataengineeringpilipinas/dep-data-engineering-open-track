@@ -4,6 +4,14 @@ All notable changes to this repository are recorded here.
 
 ---
 
+## [0.15.2] - 2026-12-14 — Demos Layout
+
+### Changed
+
+- The Recorded demos block now sits inside the Community projects section instead of being its own section. As a separate section it had shifted the alternating backgrounds of every section below it; they now match the design again. The label reads "Demo", the description no longer says "ahead of Demo Day", and a single video spans the row with the player beside the text (stacked on mobile).
+
+---
+
 ## [0.15.1] - 2026-12-13 — Demo Guide Video
 
 ### Added
