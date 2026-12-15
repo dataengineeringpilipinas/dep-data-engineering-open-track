@@ -5,6 +5,8 @@ __pycache__/
 
 reference-docs/
 .scratch/
+# Local Claude Code state and screenshots; never part of the site.
+.claude/
 AGENTS.md
 CLAUDE.md
 DESIGN.md
