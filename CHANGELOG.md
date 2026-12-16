@@ -4,6 +4,14 @@ All notable changes to this repository are recorded here.
 
 ---
 
+## [0.15.3] - 2026-12-15 — Ignore Local Tool Files
+
+### Changed
+
+- `.claude/` is now in `.gitignore`, so local Claude Code state and screenshots can't be committed by accident (one slipped into #283 and was removed before merge).
+
+---
+
 ## [0.15.2] - 2026-12-14 — Demos Layout
 
 ### Changed
