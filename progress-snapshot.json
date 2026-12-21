@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:56:16Z",
+  "generated_at": "2026-12-21T08:57:33Z",
   "issues": [
     {
       "body": "### Builder Name\n\nFroncoyz Verano\n\n### Cohort\n\n2026-A\n\n### GitHub Repo URL\n\nhttps://github.com/Connette/dep-starter-kit\n\n### Commit Hash\n\n1f5ca9de0899a3f75af3ac02b1ad601832e7b130\n\n### Self-Check\n\n- [x] My repo is public and accessible via the URL above.\n- [x] My README exists and describes the project problem and data source.\n- [x] The commit hash above points to my latest submission snapshot.",
@@ -5108,6 +5108,33 @@
       "updated_at": "2026-12-11T14:35:08Z",
       "user": {
         "login": "lordgpm"
+      }
+    },
+    {
+      "body": "### Builder Name\n\nXein Virgines\n\n### Cohort\n\nOpen Track\n\n### GitHub Repo URL\n\nhttps://github.com/xeind/dep-data-engineering-xeind\n\n### Commit Hash\n\nd8909f52615f9bd18f9ed5645036ecb42d543bb1\n\n### Which path did you take?\n\nPath B — Advanced EDA & Stakeholder Track\n\n### Notes (optional)\n\nPath B. The question is descriptive (65 years of history), and a forecast built on 66 annual points would be a toy model, so I chose segmentation and KPIs over prediction.\n\n- Segmentation: `notebooks/segmentation.ipynb` splits the record three ways: six eras (1960-2025), four birth cohorts (1960, 1975, 1990, 2005, birth to age 20), and five peer countries (Philippines, Indonesia, Malaysia, Thailand, Viet Nam). Charts saved as `output/figures/seg-*.png`.\n- KPIs: `notebooks/kpis.ipynb` defines five KPIs with written verdict rules (a move under 5% is flat; \"improved\" means better over the whole series and the last ten years). Charts saved as `output/figures/kpi-*.png`.\n- Stakeholder brief: `docs/STAKEHOLDER-BRIEF.md`.\n- New pipelines for this milestone: peers (`scripts/*_peers.py`) and NCR minimum wage vs rice price (`scripts/*_wage_rice.py`), each with a validator. `python scripts/run_pipeline.py --offline` runs every step and check.\n\nSubmitted after the deadline; the commit is the M5 snapshot, before the M6 site work.\n\n### Self-Check (both paths)\n\n- [x] `requirements.txt` is up to date with all dependencies.\n- [x] `notebooks/` contains analysis or model notebooks.\n- [x] `data/processed/` contains all output files needed for the next phase.\n- [x] The commit hash above points to my latest submission snapshot.\n\n### Path A Additional Checks (skip if Path B)\n\n- [ ] Model results or predictions are saved to `output/` or `data/processed/`.\n- [ ] Model metrics and assumptions are documented in the notebook or README.\n\n### Path B Additional Checks (skip if Path A)\n\n- [x] Segmentation or advanced EDA outputs are saved.\n- [x] A stakeholder brief or KPI summary is included.",
+      "closed_at": null,
+      "created_at": "2026-12-21T08:56:50Z",
+      "html_url": "https://github.com/dataengineeringpilipinas/dep-data-engineering-open-track/issues/285",
+      "labels": [
+        {
+          "name": "milestone-submission"
+        },
+        {
+          "name": "M5"
+        },
+        {
+          "name": "ready-for-review"
+        },
+        {
+          "name": "late-submission"
+        }
+      ],
+      "number": 285,
+      "pull_request": false,
+      "title": "[M5] Xein Virgines — 1960 vs 2025: Who Had It Better?",
+      "updated_at": "2026-12-21T08:57:11Z",
+      "user": {
+        "login": "xeind"
       }
     }
   ]
