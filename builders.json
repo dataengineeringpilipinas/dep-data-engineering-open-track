@@ -1,6 +1,6 @@
 {
   "cohort": "2026-A",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "source": "GitHub milestone-submission issues + enrolled-participants.json",
   "builders": [
     {
@@ -154,10 +154,10 @@
       "projectTopic": "1960 vs 2025: Who Had It Better?",
       "startDate": "2026-06-22",
       "activeWeek": "W24",
-      "currentMilestone": 5,
+      "currentMilestone": 6,
       "milestonesSubmitted": 6,
-      "milestonesPassed": 5,
-      "phase": "Non-Predictive"
+      "milestonesPassed": 6,
+      "phase": "Packaging & Deployment"
     },
     {
       "name": "Quidor, Adrean Jan G.",
