@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:57:16Z",
+  "generated_at": "2026-12-23T10:06:10Z",
   "issues": [
     {
       "body": "### Builder Name\n\nFroncoyz Verano\n\n### Cohort\n\n2026-A\n\n### GitHub Repo URL\n\nhttps://github.com/Connette/dep-starter-kit\n\n### Commit Hash\n\n1f5ca9de0899a3f75af3ac02b1ad601832e7b130\n\n### Self-Check\n\n- [x] My repo is public and accessible via the URL above.\n- [x] My README exists and describes the project problem and data source.\n- [x] The commit hash above points to my latest submission snapshot.",
@@ -514,7 +514,7 @@
       "title": "[M0] <John Lopez> — <MaxiPay PH>",
       "updated_at": "2026-07-08T01:21:52Z",
       "user": {
-        "login": "jatjatlopez"
+        "login": "johnbblopez"
       }
     },
     {
@@ -2035,7 +2035,7 @@
       "title": "[M1] <John Lopez> — <MaxiPay PH>",
       "updated_at": "2026-07-29T11:43:44Z",
       "user": {
-        "login": "jatjatlopez"
+        "login": "johnbblopez"
       }
     },
     {
@@ -3028,7 +3028,7 @@
       "title": "[M2] John Lopez — MaxiPay PH",
       "updated_at": "2026-08-15T15:11:24Z",
       "user": {
-        "login": "jatjatlopez"
+        "login": "johnbblopez"
       }
     },
     {
@@ -3820,7 +3820,7 @@
       "title": "[M3] John Lopez — MaxiPay PH",
       "updated_at": "2026-10-05T12:29:43Z",
       "user": {
-        "login": "jatjatlopez"
+        "login": "johnbblopez"
       }
     },
     {
