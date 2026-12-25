@@ -1,6 +1,6 @@
 {
   "cohort": "2026-A",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "source": "GitHub milestone-submission issues + enrolled-participants.json",
   "builders": [
     {
@@ -202,10 +202,10 @@
       "projectTopic": "MakatiAir Insight: Urban Air Quality & Health Correlation Engine",
       "startDate": "2026-06-22",
       "activeWeek": "W24",
-      "currentMilestone": 4,
-      "milestonesSubmitted": 5,
-      "milestonesPassed": 4,
-      "phase": "Analysis & Insights"
+      "currentMilestone": 5,
+      "milestonesSubmitted": 6,
+      "milestonesPassed": 5,
+      "phase": "Non-Predictive"
     },
     {
       "name": "Asa, Rolando P.",
