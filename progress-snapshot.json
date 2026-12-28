@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T01:31:08Z",
+  "generated_at": "2026-12-28T08:09:29Z",
   "issues": [
     {
       "body": "### Builder Name\n\nFroncoyz Verano\n\n### Cohort\n\n2026-A\n\n### GitHub Repo URL\n\nhttps://github.com/Connette/dep-starter-kit\n\n### Commit Hash\n\n1f5ca9de0899a3f75af3ac02b1ad601832e7b130\n\n### Self-Check\n\n- [x] My repo is public and accessible via the URL above.\n- [x] My README exists and describes the project problem and data source.\n- [x] The commit hash above points to my latest submission snapshot.",
@@ -5189,6 +5189,87 @@
       "updated_at": "2026-12-26T23:58:14Z",
       "user": {
         "login": "abgacs"
+      }
+    },
+    {
+      "body": "### Builder Name\n\nJohn Benedict Lopez\n\n### Cohort\n\n2026-A\n\n### GitHub Repo URL\n\nhttps://github.com/johnbblopez/dep-data-engineering-lopez\n\n### Commit Hash\n\nea2092ae534f06bab5fa386276e4a3705da6946d\n\n### Phase 5 path\n\nPath B — Advanced EDA & Stakeholder Track\n\n### Self-Check\n\n- [x] `notebooks/` contains at least one `.ipynb` analysis notebook.\n- [x] The notebook runs end-to-end without errors on `data/processed/` inputs.\n- [x] `requirements.txt` is up to date.\n- [x] My README documents the key findings and links to the notebook.\n- [x] The commit hash above points to my latest submission snapshot.",
+      "closed_at": null,
+      "created_at": "2026-12-28T05:04:14Z",
+      "html_url": "https://github.com/dataengineeringpilipinas/dep-data-engineering-open-track/issues/288",
+      "labels": [
+        {
+          "name": "milestone-submission"
+        },
+        {
+          "name": "M4"
+        },
+        {
+          "name": "ready-for-review"
+        },
+        {
+          "name": "late-submission"
+        }
+      ],
+      "number": 288,
+      "pull_request": false,
+      "title": "[M4] John Lopez — MaxiPay PH",
+      "updated_at": "2026-12-28T05:04:34Z",
+      "user": {
+        "login": "johnbblopez"
+      }
+    },
+    {
+      "body": "### Builder Name\n\nJohn Benedict Lopez\n\n### Cohort\n\n2026-A\n\n### GitHub Repo URL\n\nhttps://github.com/johnbblopez/dep-data-engineering-lopez\n\n### Commit Hash\n\nea2092ae534f06bab5fa386276e4a3705da6946d\n\n### Which path did you take?\n\nPath B — Advanced EDA & Stakeholder Track\n\n### Notes (optional)\n\nLinear regression on monthly PSA CPI to forecast inflation for the next 12 months, used to estimate RTPI. Test RMSE 1.31 vs 1.58 for a naive forecast. I used Claude (AI) to help build Weeks 15-24; it is listed as co-author on those commits.\n\n### Self-Check (both paths)\n\n- [x] `requirements.txt` is up to date with all dependencies.\n- [x] `notebooks/` contains analysis or model notebooks.\n- [x] `data/processed/` contains all output files needed for the next phase.\n- [x] The commit hash above points to my latest submission snapshot.\n\n### Path A Additional Checks (skip if Path B)\n\n- [ ] Model results or predictions are saved to `output/` or `data/processed/`.\n- [ ] Model metrics and assumptions are documented in the notebook or README.\n\n### Path B Additional Checks (skip if Path A)\n\n- [ ] Segmentation or advanced EDA outputs are saved.\n- [ ] A stakeholder brief or KPI summary is included.",
+      "closed_at": null,
+      "created_at": "2026-12-28T05:04:46Z",
+      "html_url": "https://github.com/dataengineeringpilipinas/dep-data-engineering-open-track/issues/289",
+      "labels": [
+        {
+          "name": "milestone-submission"
+        },
+        {
+          "name": "M5"
+        },
+        {
+          "name": "waiting-on-prerequisite"
+        },
+        {
+          "name": "late-submission"
+        }
+      ],
+      "number": 289,
+      "pull_request": false,
+      "title": "[M5] John Lopez — MaxiPay PH",
+      "updated_at": "2026-12-28T05:05:07Z",
+      "user": {
+        "login": "johnbblopez"
+      }
+    },
+    {
+      "body": "### Builder Name\n\nJohn Benedict Lopez\n\n### Cohort\n\n2026-A\n\n### GitHub Repo URL\n\nhttps://github.com/johnbblopez/dep-data-engineering-lopez\n\n### Commit Hash\n\nea2092ae534f06bab5fa386276e4a3705da6946d\n\n### Live Project URL\n\nhttps://johnbblopez.github.io/dep-data-engineering-lopez/\n\n### Self-Check\n\n- [x] `dashboard/index.html` exists in my repo.\n- [x] The live URL above loads correctly in a browser.\n- [x] `requirements.txt` is complete and up to date.\n- [x] My README includes the live URL and a project summary.\n- [x] I have a short demo script or presentation ready.\n- [x] The commit hash above points to my latest submission snapshot.",
+      "closed_at": null,
+      "created_at": "2026-12-28T05:05:06Z",
+      "html_url": "https://github.com/dataengineeringpilipinas/dep-data-engineering-open-track/issues/290",
+      "labels": [
+        {
+          "name": "milestone-submission"
+        },
+        {
+          "name": "M6"
+        },
+        {
+          "name": "waiting-on-prerequisite"
+        },
+        {
+          "name": "late-submission"
+        }
+      ],
+      "number": 290,
+      "pull_request": false,
+      "title": "[M6] John Lopez — MaxiPay PH",
+      "updated_at": "2026-12-28T05:05:30Z",
+      "user": {
+        "login": "johnbblopez"
       }
     }
   ]
