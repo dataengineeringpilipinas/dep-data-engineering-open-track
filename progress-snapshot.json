@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:07:01Z",
+  "generated_at": "2026-12-31T02:44:38Z",
   "issues": [
     {
       "body": "### Builder Name\n\nFroncoyz Verano\n\n### Cohort\n\n2026-A\n\n### GitHub Repo URL\n\nhttps://github.com/Connette/dep-starter-kit\n\n### Commit Hash\n\n1f5ca9de0899a3f75af3ac02b1ad601832e7b130\n\n### Self-Check\n\n- [x] My repo is public and accessible via the URL above.\n- [x] My README exists and describes the project problem and data source.\n- [x] The commit hash above points to my latest submission snapshot.",
@@ -5267,14 +5267,14 @@
       "number": 290,
       "pull_request": false,
       "title": "[M6] John Lopez — MaxiPay PH",
-      "updated_at": "2026-12-30T07:33:10Z",
+      "updated_at": "2026-12-31T01:36:41Z",
       "user": {
         "login": "johnbblopez"
       }
     },
     {
       "body": "### Builder Name\n\nAb Gacusan\n\n### Cohort\n\n2026-A\n\n### GitHub Repo URL\n\nhttps://github.com/abgacs/dep-data-engineering-princegacusan\n\n### Commit Hash\n\na4395e4630678971da79d93a7c5baca216ffbf08\n\n### Live Project URL\n\nhttps://abgacs.github.io/dep-data-engineering-princegacusan/\n\n### Self-Check\n\n- [x] `dashboard/index.html` exists in my repo.\n- [x] The live URL above loads correctly in a browser.\n- [x] `requirements.txt` is complete and up to date.\n- [x] My README includes the live URL and a project summary.\n- [x] I have a short demo script or presentation ready.\n- [x] The commit hash above points to my latest submission snapshot.",
-      "closed_at": null,
+      "closed_at": "2026-12-31T01:35:42Z",
       "created_at": "2026-12-29T18:04:30Z",
       "html_url": "https://github.com/dataengineeringpilipinas/dep-data-engineering-open-track/issues/291",
       "labels": [
@@ -5282,7 +5282,7 @@
           "name": "milestone-submission"
         },
         {
-          "name": "needs-improvement"
+          "name": "passed"
         },
         {
           "name": "M6"
@@ -5294,7 +5294,7 @@
       "number": 291,
       "pull_request": false,
       "title": "[M6] Prince Abraham Gacusan — MakatiAir Insight",
-      "updated_at": "2026-12-30T16:51:37Z",
+      "updated_at": "2026-12-31T01:35:43Z",
       "user": {
         "login": "abgacs"
       }
